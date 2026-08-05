@@ -57,7 +57,7 @@ export default function Hero() {
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </a>
             <a
-              href="https://github.com/"
+              href="https://github.com/Piyushpradhan-2028"
               target="_blank"
               rel="noopener noreferrer"
               className="hud-frame inline-flex items-center gap-2 px-6 py-3.5 bg-panel text-ink font-display uppercase tracking-[0.05em] text-sm"

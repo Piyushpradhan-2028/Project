@@ -28,13 +28,13 @@ export default function Footer() {
               <li className="flex items-center gap-2">
                 <Mail size={15} className="text-ink-faint" />
                 <a href="mailto:piyush@example.com" className="hover:text-cyan transition-colors">
-                  piyush@example.com
+                  piyushboss892@gmail.com
                 </a>
               </li>
               <li className="flex items-center gap-2">
                 <FaGithub size={15} className="text-ink-faint" />
                 <a
-                  href="https://github.com/"
+                  href="https://github.com/Piyushpradhan-2028"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-cyan transition-colors"
@@ -45,7 +45,7 @@ export default function Footer() {
               <li className="flex items-center gap-2">
                 <FaLinkedin size={15} className="text-ink-faint" />
                 <a
-                  href="https://linkedin.com/"
+                  href="https://www.linkedin.com/in/piyush-pradhan-8b6093303/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-cyan transition-colors"
