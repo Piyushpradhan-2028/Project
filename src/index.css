@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background-color: #EFEDE4;
+  color: #111111;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+::selection { background: #F4FF3D; color: #111111; }
+
+::-webkit-scrollbar { width: 12px; }
+::-webkit-scrollbar-track { background: #EFEDE4; border-left: 2px solid #111111; }
+::-webkit-scrollbar-thumb { background: #1435F0; border: 2px solid #111111; }
+::-webkit-scrollbar-thumb:hover { background: #FF2D8A; }
+
+/* ---------------------------------------------------------------- */
+/* BRUTALIST OVERRIDES — sharp corners, no blur, no glass anywhere   */
+/* ---------------------------------------------------------------- */
+*, *::before, *::after {
+  border-radius: 0 !important;
+}
+[class*="blur-"],
+[class*="backdrop-blur"],
+[class*="drop-shadow"] {
+  filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* HUD frame -> reused as the signature brutalist hover-shift box.
+   Thick black border by default; on hover the whole element punches
+   up-and-left while a hard offset shadow appears behind it. */
+.hud-frame {
+  position: relative;
+  border: 3px solid #111111;
+  box-shadow: 6px 6px 0 0 #111111;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.hud-frame:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 0 #111111;
+}
+.hud-frame:active {
+  transform: translate(0px, 0px);
+  box-shadow: 3px 3px 0 0 #111111;
+}
+
+.text-glow {
+  text-shadow: 3px 3px 0 #F4FF3D;
+}
+.font-display { letter-spacing: 0.01em; }
+
+.bg-grid-fade {
+  background-image:
+    linear-gradient(rgba(17,17,17,0.12) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(17,17,17,0.12) 2px, transparent 2px);
+  background-size: 48px 48px;
+}
+
+.stamp {
+  transform: rotate(-4deg);
+  display: inline-block;
+}
