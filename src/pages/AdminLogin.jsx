@@ -89,10 +89,7 @@ export default function AdminLogin() {
           </button>
         </form>
 
-        <p className="mt-6 text-[11px] text-ink-faint font-mono leading-relaxed text-center">
-          Default password is <code className="text-cyan">showcase123</code> — set
-          VITE_ADMIN_PASSWORD in .env to change it.
-        </p>
+        
       </motion.div>
     </div>
   );
