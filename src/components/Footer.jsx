@@ -67,7 +67,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="hud-frame inline-flex items-center gap-2 w-fit px-4 py-2 border border-edge hover:border-coral/60 hover:text-coral transition-colors"
               >
-                <FileText size={14} /> Resume
+                <FileText size={14} /> resume 
               </a>
             </div>
           </div>

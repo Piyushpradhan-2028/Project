@@ -50,10 +50,10 @@ export default function Hero() {
 
           <div className="mt-9 flex flex-wrap items-center gap-5">
             <a
-              href="#projects"
+              href="https://piyush-prh.netlify.app/"
               className="hud-frame group inline-flex items-center gap-2 px-6 py-3.5 bg-cyan text-white font-display uppercase tracking-[0.05em] text-sm"
             >
-              Explore My Projects
+              Explore My Profile portfolio
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </a>
             <a
