@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { X, Github, ExternalLink, Link2, Check, Layers } from "lucide-react";
+import { X, ExternalLink, Link2, Check, Layers } from "lucide-react";
+import { FaGithub } from "react-icons/fa";
 
 export default function ProjectDetailsModal({ project, onClose }) {
   const [copied, setCopied] = useState(false);
@@ -149,7 +150,7 @@ export default function ProjectDetailsModal({ project, onClose }) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 px-5 py-2.5 border border-edge text-ink hover:border-cyan/50 hover:text-cyan font-display uppercase tracking-wider text-sm transition-colors"
                   >
-                    <Github size={15} /> GitHub Repo
+                    <FaGithub size={15} /> GitHub Repo
                   </a>
                 )}
                 {project.liveUrl && (

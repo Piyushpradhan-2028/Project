@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Github, ExternalLink, Eye, Star } from "lucide-react";
+import { ExternalLink, Eye, Star } from "lucide-react";
+import { FaGithub } from "react-icons/fa";
 
 const STATUS_STYLES = {
   Completed: "text-cyan border-cyan/40 bg-cyan/10",
@@ -84,7 +85,7 @@ export default function ProjectCard({ project, onViewDetails, index = 0 }) {
               onClick={(e) => e.stopPropagation()}
               className="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-display uppercase tracking-wider border border-edge text-ink-dim hover:border-cyan/50 hover:text-cyan transition-colors"
             >
-              <Github size={13} /> GitHub
+              <FaGithub size={13} /> GitHub
             </a>
           )}
           {project.liveUrl && (

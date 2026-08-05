@@ -1,18 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import {
-  Plus,
-  Pencil,
-  Trash2,
-  LogOut,
-  ArrowLeft,
-  Star,
-  Github,
-  ExternalLink,
-  LayoutGrid,
-  Search,
-} from "lucide-react";
+import { Plus, Pencil, Trash2, LogOut, ArrowLeft, Star, ExternalLink, LayoutGrid, Search } from "lucide-react";
+import { FaGithub } from "react-icons/fa";
 import {
   getAllProjects,
   createProject,
@@ -211,7 +201,7 @@ export default function AdminDashboard() {
                   <div className="flex items-center gap-3 mt-1.5 text-[11px] text-ink-faint">
                     {project.githubUrl && (
                       <span className="inline-flex items-center gap-1">
-                        <Github size={11} /> linked
+                        <FaGithub size={11} /> linked
                       </span>
                     )}
                     {project.liveUrl && (

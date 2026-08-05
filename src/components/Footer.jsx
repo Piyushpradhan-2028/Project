@@ -1,5 +1,5 @@
-import { Github, Linkedin, FileText, Mail, Zap } from "lucide-react";
-
+import { FileText, Mail, Zap } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 export default function Footer() {
   return (
     <footer id="contact" className="border-t border-edge bg-panel/40 mt-24">
@@ -32,7 +32,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center gap-2">
-                <Github size={15} className="text-ink-faint" />
+                <FaGithub size={15} className="text-ink-faint" />
                 <a
                   href="https://github.com/"
                   target="_blank"
@@ -43,7 +43,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center gap-2">
-                <Linkedin size={15} className="text-ink-faint" />
+                <FaLinkedin size={15} className="text-ink-faint" />
                 <a
                   href="https://linkedin.com/"
                   target="_blank"

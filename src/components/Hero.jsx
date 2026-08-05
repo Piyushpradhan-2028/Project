@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Github, Sparkles, Code2 } from "lucide-react";
+import { ArrowRight, Sparkles, Code2 } from "lucide-react";
+import { FaGithub } from "react-icons/fa";
 
 const TICKER_ITEMS = [
   "AI PROJECTS", "WEB APPS", "IOT EXPERIMENTS", "OPEN TO WORK",
@@ -61,7 +62,7 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="hud-frame inline-flex items-center gap-2 px-6 py-3.5 bg-panel text-ink font-display uppercase tracking-[0.05em] text-sm"
             >
-              <Github size={16} /> View GitHub
+            <FaGithub size={16} /> View GitHub
             </a>
           </div>
         </motion.div>
