@@ -29,6 +29,56 @@ const sampleProjects = [
     order: 1,
   },
   {
+    id: "WIKITALE",
+    title: "WIKITALE",
+    tagline: "Turn any Wikipedia article into a story you actually want to read.",
+    description:
+      "Wiki Story is a web app that turns Wikipedia knowledge into an easy-to-read story format. Instead of long, dense articles, users get a simple, engaging way to learn about a topic.",
+    problem:
+      "Wikipedia articles are long and text-heavy, so many readers find it hard to stay engaged or quickly understand a topic.",
+    solution:
+      "A responsive web app that fetches Wikipedia content and presents it as a short, story-style experience that is quick and enjoyable to read.",
+    features: [
+      "Convert long wikipedia story to short",
+      "Converting intresting animation ",
+      "AI feedback on clarity, filler words & structure",
+      "pregress will improve",
+    ],
+    technologies: ["HTML", "JavaScript", "CSS" , "the Wikipedia API" , "responsive web design" , "Netlify for hosting" , "AI API"],
+    githubUrl: "https://github.com/Piyushpradhan-2028/Wikipedia-to-story",
+    liveUrl: "https://wikipedia-story.netlify.app/",
+    category: "Web",
+    status: "Completed",
+    featured: true,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_2d1e36ZHXPoOF_3RyA-U_VKqARz4nXCJa13MzVGU4g&s=10",
+    order: 1,
+  },
+  {
+    id: "HOLOGRAM",
+    title: "HOLOGRAM",
+    tagline: "Shows the all parts of the thing",
+    description:
+      "Hologram 3D is a web app that shows 80 detailed 3D models (cars, bikes, war vehicles and guns) as glowing dotted holograms. You control them with hand gestures through your webcam, or with a mouse, to rotate, zoom, move and “explode” a model into its internal parts.",
+    problem:
+      "Exploring the internal parts of complex objects like vehicles usually needs expensive hardware, physical models or keyboard-and-mouse software that feels unnatural",
+    solution:
+      "A browser-based holographic viewer that renders each model as a GPU-drawn dot cloud and uses real-time hand tracking for touch-free control, with no special hardware beyond a webcam.",
+    features: [
+      "Know deelpy about any thing",
+      "Real-world vechile and many more",
+      "AI on clarity, filler parts & structure",
+      "Nmaed all the component parts",
+    ],
+    technologies: ["React","vite","Three.js","JavaScript", "CSS" , "HTML5 Canvas" , "MediaPipe Hand Landmarker"],
+    githubUrl: "https://github.com/Piyushpradhan-2028/interview-coach",
+    liveUrl: "https://holo-gram.netlify.app/",
+    category: "Web",
+    status: "Completed",
+    featured: true,
+    image: "https://www.shutterstock.com/shutterstock/videos/3751238303/thumb/4.jpg?ip=x480",
+    order: 1,
+  },
+  {
     id: "campus-connect",
     title: "Campus Connect",
     tagline: "A social hub for club events and student communities.",
